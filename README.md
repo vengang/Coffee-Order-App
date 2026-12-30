@@ -31,9 +31,7 @@ A mobile coffee ordering application built with Flutter. Users can explore coffe
 
 Explore featured coffee products and discover available drinks.
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/8e0ef5eb-9b57-4c3d-a73c-7bc200eab25d](https://github.com/user-attachments/assets/8e0ef5eb-9b57-4c3d-a73c-7bc200eab25d)" width="280" alt="Coffee App Home Screen"/>
-\</p>
+<img src="[https://github.com/user-attachments/assets/8e0ef5eb-9b57-4c3d-a73c-7bc200eab25d](https://github.com/user-attachments/assets/8e0ef5eb-9b57-4c3d-a73c-7bc200eab25d)" width="280" alt="Coffee App Home Screen"/>
 
 ### 2. Menu Screen
 
